@@ -1,22 +1,12 @@
-# HMS · Estação Clínica de Pronto-Socorro
+# HMS · Protótipo de pronto-socorro
 
-**Protótipo de workflow clínico para reduzir fricção documental no atendimento de urgência.**
+**Histórico de interface** · [Conheça o Zera PS](https://github.com/joyceradis/ZeraPS) · [Portfólio](https://github.com/joyceradis)
 
-> **English:** Emergency-department workflow prototype focused on reducing documentation friction and unnecessary navigation.
+O HMS explora como reduzir a redigitação durante o atendimento de urgência. Este repositório preserva o primeiro desenho da estação de trabalho. O desenvolvimento do fluxo de plantão e de reavaliações prossegue no Zera PS.
 
-[**Abrir demonstração**](https://joyceradis.github.io/HMS/)
+[Abrir o protótipo original](https://joyceradis.github.io/HMS/) · [Histórico de alterações](https://github.com/joyceradis/HMS/commits/main/)
 
-## Identidade e limites do projeto
-
-**Categoria:** protótipo histórico de UX clínica.
-
-O **HMS** registra uma etapa anterior de experimentação para a estação de pronto-socorro. O [ZeraPS](https://github.com/joyceradis/ZeraPS) aprofunda o workflow e a modelagem temporal em outro repositório.
-
-HMS **não** precisa ser incorporado à Radis nem migrado para o ZeraPS para que seu código continue útil como referência. Não há migração ou integração funcional implementada.
-
-**Estado:** protótipo de desenvolvimento, não aplicação assistencial homologada.
-
-**Rastreabilidade:** [histórico do README](https://github.com/joyceradis/HMS/commits/main/README.md) · [PRs](https://github.com/joyceradis/HMS/pulls?q=is%3Apr).
+Use apenas exemplos fictícios. A interface não foi homologada para atendimento e não compartilha dados com o Zera PS.
 
 ## O que este repositório demonstra
 
@@ -27,8 +17,6 @@ HMS **não** precisa ser incorporado à Radis nem migrado para o ZeraPS para que
 | Lógica client-side | JavaScript para estado de navegação, cenários e interação contextual |
 | UX sob restrição | desenho orientado a rapidez, previsibilidade e redução de redigitação |
 | Evolução de produto | decisões deste protótipo preservadas e posteriormente aprofundadas no Zera PS |
-
-**Portfolio signal:** clinical UX · workflow prototyping · JavaScript · product iteration · emergency-care domain knowledge
 
 O HMS é um projeto de interface para pronto-socorro de Clínica Médica. Foi criado a partir de um problema operacional concreto: em ambientes de alto volume, o médico precisa registrar, consultar e reutilizar informação clínica com velocidade sem transformar o atendimento em uma sequência de telas e redigitação.
 
@@ -108,7 +96,7 @@ O HMS representa uma etapa anterior da exploração de workflow clínico que pos
 
 ## Status
 
-**Protótipo em desenvolvimento.** Não é sistema assistencial homologado e não deve ser utilizado como fonte autônoma de decisão clínica.
+**Protótipo histórico.** Não é sistema assistencial homologado e não deve ser utilizado como fonte autônoma de decisão clínica.
 
 ## Autoria
 
